@@ -1,5 +1,5 @@
 # Backup My Project
-Backup My Project: a PowerShell script that archives a project folder (or file) into a zip file, from the **Send to** menu
+Backup My Project: A PowerShell script that archives a project folder (or file) into a zip file, from the **Send to** menu
 
 
 
